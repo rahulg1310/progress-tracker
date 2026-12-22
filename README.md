@@ -1,7 +1,3 @@
-from pathlib import Path
-
-readme = r'''# Kairo 🎮
-
 **Your personal gaming progress tracker.**
 
 Kairo is a full-stack web application that helps gamers organize their game library, record gaming sessions, and keep track of their gaming journey in one place.
